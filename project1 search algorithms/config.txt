@@ -1,0 +1,8 @@
+Grid Width = 10
+Grid Length = 10
+Start = (0,0)
+Goal = (9,9)
+Min Cost = 1
+Max Cost = 20
+Seed = 111
+Algorithm = ucs
